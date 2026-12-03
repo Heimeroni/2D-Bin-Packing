@@ -19,12 +19,13 @@
 ### Lösungsansätze
 
 - Einarbeitung in GitHub
-- Einschränkung des Packproblems in zwei Dimensionen, um den Projektumfang überschaubar zu halten
-- Aufteilung des Projects in kleiner Aufgaben mit Hilfe eines Product Backlogs
+- Einschränkung des Packproblems auf zwei Dimensionen, um den Projektumfang überschaubar zu halten
+- Aufteilung des Projects in kleinere Aufgaben mithilfe eines Product Backlogs
 
 ### Ergebnisse
 
-- GitHub Repository erfolgreich aufgesetzt
+- GitHub-Repository erfolgreich aufgesetzt
 - Entwicklungsumgebung in GitHub Codespaces eingerichtet und erfolgreich getestet
 - Product Backlog mit ersten Aufgaben erstellt
 - Grundlegende Projektidee festgelegt
+- Anforderungen und Rahmenbedingungen erfolgreich festgelegt
