@@ -2,10 +2,12 @@
     Autor*in: Lukas Heim
     Letztes Änderungsdatum: 10.12.2026
 */
+
+#pragma once
 #ifndef PAKET_H
 #define PAKET_H
 
-typedef struct paket {
+typedef struct {
 
     int id;
     int width;

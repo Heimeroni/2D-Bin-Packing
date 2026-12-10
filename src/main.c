@@ -1,14 +1,20 @@
 #include <stdio.h>
 #include "paket.h"
+#include "container.h"
+
 
 
 int main() {
+
 
     Paket pakete[3] = {
     { 1,40,30,20,0,0,0 },
     { 2,20,20,10,0,0,0 },
     { 3,50,40,35,0,0,0 }
 };
+
+Container container = {1,2000,1000,500,0,0};
+printf("Maximalgewicht Container: %d\n", container.maxWeight);
 
 for (int i = 0; i < 3; i++) {
 
