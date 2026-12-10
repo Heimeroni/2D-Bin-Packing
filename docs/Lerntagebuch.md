@@ -29,3 +29,33 @@
 - Product Backlog mit ersten Aufgaben erstellt
 - Grundlegende Projektidee festgelegt
 - Anforderungen und Rahmenbedingungen erfolgreich festgelegt
+
+
+## Coaching 10.12.2026
+
+### Planung
+
+- Headerdatei für Pakete erstellen
+- Headerdatei für Container erstellen
+- Strukturen testen
+- Backlog aktualisieren
+
+### Herausforderungen
+
+- Umgang mit Headerdateien und Include Guards
+- Initialisierung eines Arrays aus Structs
+- Zugriff auf einzelne Eigenschaften eines Pakets
+- Fehler beim Kompilieren aufgrund eines falschen Dateipfads
+
+### Lösungsansätze
+
+- Aufteilung des Programms in separate Headerdateien
+- Schritweises Testen der Paket-Datenstruktur
+- Verwendung von Testdaten zur Überprüfung der Funktionalität
+- Korrektur des Dateipfads beim Kompilieren
+
+### Ergebnisse
+
+- Paket und Container Datenstruktur erstellt
+- Datenstrukturen auf GitHub raufgeladen
+- Backlog aktualisiert
