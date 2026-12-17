@@ -4,9 +4,8 @@
 */
 
 #pragma once
-#ifndef CONTAINER_H
 #define CONTAINER_H
-#include "paket.h"
+#include "package.h"
 
 typedef struct {
 
@@ -15,10 +14,9 @@ typedef struct {
     int height;
     int maxWeight;
     int currentWeight;
-    int packageCount;
-    Paket packets[256];
+    int packetCount;
+    Package packets[256];
    
 
 } Container;
 
-#endif

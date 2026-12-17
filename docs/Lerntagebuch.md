@@ -59,3 +59,6 @@
 - Paket und Container Datenstruktur erstellt
 - Datenstrukturen auf GitHub raufgeladen
 - Backlog aktualisiert
+
+
+## Coaching 17.12.2026

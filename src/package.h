@@ -4,8 +4,7 @@
 */
 
 #pragma once
-#ifndef PAKET_H
-#define PAKET_H
+#define PACKAGE_H
 
 typedef struct {
 
@@ -15,6 +14,5 @@ typedef struct {
     int weight;
     int x;
     int y;
-} Paket;
+} Package;
 
-#endif

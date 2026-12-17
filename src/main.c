@@ -1,35 +1,55 @@
 #include <stdio.h>
-#include "paket.h"
+#include "package.h"
 #include "container.h"
 
 
 
 int main() {
 
-    Paket pakete[3] = {
-    { 1,40,30,20,0,0,0},
-    { 2,20,20,10,0,0,0},
-    { 3,50,40,35,0,0,0}
-};
+   FILE *containerF = fopen("data/container.csv", "r");
 
-Container container1 = {1,2000,1000,500,0,0};
-for (int i = 0; i < 3; i = i + 1){
-    if (container1.packageCount < 256){
+   if (containerF == NULL){
+    printf("Unable to open file for containers!");
+    return 1;
+   }
 
-        container1.packets[container1.packageCount] = pakete[i];
-        container1.packageCount = container1.packageCount + 1;
-        container1.currentWeight = container1.currentWeight + pakete[i].weight;
-    }
-    else {
-        printf("Kein Speicherplatz zur Verfügung\n");
-    }
-}
+   Container container1 = {0};
 
-for (int i = 0; i < container1.packageCount; i = i +1){
-    printf("%dkg\n", container1.packets[i].weight);
+   fscanf(containerF, "%*[^\n]");
+   int resultC = fscanf(containerF, "%d,%d,%d,%d", &container1.id, &container1.width, &container1.height, &container1.maxWeight);
+   
 
-}
+   if (resultC != 4) {
+    printf("File for containers is not complete!\n");
+    fclose(containerF);
+    return 1;
+   }
 
-printf("Anzahl Pakete:%d\nAktuelles Gewicht:%d\n", container1.packageCount, container1.currentWeight);
-return 0;
+   fclose(containerF);
+   printf("ID: %d\nWidth: %d\nHeight: %d\nMax Weight: %d\n", container1.id, container1.width, container1.height, container1.maxWeight);
+
+
+   FILE *packagesF = fopen("data/packages.csv", "r");
+
+   if (packagesF == NULL){
+    printf("Unable to open file for packages!");
+    return 1;
+   }
+
+   Package package1 = {0};
+   fscanf(packagesF, "%*[^\n]");
+   int resultP = fscanf(packagesF, "%d,%d,%d,%d", &package1.id, &package1.width, &package1.height, &package1.weight);
+
+   if (resultP != 4) {
+    printf("File for packages is not complete\n");
+    fclose(packagesF);
+    return 1;
+   }
+
+   fclose(packagesF);
+   printf("ID: %d\nWidth: %d\nHeight: %d\nWeight: %d\n", package1.id, package1.width, package1.height, package1.weight);
+
+
+
+   return 0;
 }
