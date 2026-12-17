@@ -1,6 +1,6 @@
 /*  In diesem Modul werden die Eigenschaften der Pakete definiert
     Autor*in: Lukas Heim
-    Letztes Änderungsdatum: 10.12.2026
+    Letztes Änderungsdatum: 17.12.2026
 */
 
 #pragma once
@@ -15,8 +15,6 @@ typedef struct {
     int weight;
     int x;
     int y;
-    int placed;
-
 } Paket;
 
 #endif
