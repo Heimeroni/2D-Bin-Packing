@@ -62,3 +62,29 @@
 
 
 ## Coaching 17.12.2026
+
+## Planung
+
+- Datenstruktur für Container fertigstellen
+- Mit dem Einlesen von Daten beginnen
+- Backlog aktualiesieren
+
+## Herausforderungen
+
+- Speicherung und Verwaltung von Paketen innerhalb eines Containers
+- Umgang mit  Dateipointern und Speicheradressen
+- Einlesen von CSV-Dateien mit Spaltenüberschriften
+
+## Lösungsansätze
+
+- Erweiterung der Container Struktur um ein Paket Array
+- Verwendung von separaten CSV-Dateien für Container und Pakete
+- Verwendung von fopen, fascanf und fclose zum einlesen von Daten
+
+
+## Ergebnisse
+
+- Container Datenstruktur erfolgreich üerarbeitet und getestet
+- CSV-Dateien für Container und Pakete erstellt
+- Containerdaten aud einer CSV-Datei gelesen
+- Erstes Paket aus einer CSV-Datei gelesen
