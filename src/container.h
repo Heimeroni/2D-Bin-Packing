@@ -1,10 +1,9 @@
 /*  In diesem Modul werden die Eigenschaften der Container definiert
     Autor*in Lukas Heim
-    Letztes Änderungsdatum: 17.12.2026
+    Letztes Änderungsdatum: 18.12.2026
 */
 
 #pragma once
-#define CONTAINER_H
 #include "package.h"
 
 typedef struct {
@@ -15,7 +14,7 @@ typedef struct {
     int maxWeight;
     int currentWeight;
     int packetCount;
-    Package packets[256];
+    Package packages[256];
    
 
 } Container;

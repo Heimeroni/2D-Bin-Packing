@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include "package.h"
 #include "container.h"
+#include "packing.h"
 
 
 
@@ -61,6 +62,10 @@ printf("Number of packages; %d\n", packageCount);
 for (int i = 0; i < packageCount; i = i + 1){
    printf("Package %d: %d x %d, Weight: %d kg\n", packages[i].id, packages[i].width, packages[i].height, packages[i].weight);
 }
+
+int result = checkBounds(container1, packages[0],0,0);
+
+printf("%d\n", result);
 
    return 0;
 }
