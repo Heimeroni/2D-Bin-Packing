@@ -65,7 +65,7 @@ for (int i = 0; i < packageCount; i = i + 1){
 
 int result = checkBounds(container1, packages[0],0,0);
 
-printf("%d\n", result);
-
+int overlap = checkOverlap(packages[0], packages[1]);
+printf("%d\n", overlap);
    return 0;
 }

@@ -14,3 +14,19 @@
         }
         return 1;
     }
+
+    int checkOverlap(Package packageA, Package packageB) {
+        if(packageA.x + packageA.width <= packageB.x) {
+            return 0;
+        }
+        if(packageB.x + packageB.width <= packageA.x) {
+            return 0;
+        }
+        if(packageA.y + packageA.height <= packageB.y) {
+            return 0;
+        }
+        if(packageB.y + packageB.height <= packageA.y) {
+            return 0;
+        }
+        return 1;
+    }

@@ -8,3 +8,5 @@
 #include "package.h"
 
 int checkBounds(Container container, Package package, int x, int y);
+
+int checkOverlap(Package packageA, Package packageB);

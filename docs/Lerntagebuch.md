@@ -93,8 +93,26 @@
 
 ### Planung
 
+- Einlesen der CSV-Dateien fertigstellen
+- Überprüfung der Containergrenzen implementieren
+- Mit der Überprüfung von Paketüberschneidungen beginnen
+
 ### Herausforderungen
+
+- Einlesen einer unbekannten Anzahl von Paketen
+- Berechnung der Paketgrenzen und Überschneidungen
+- Kompilierung meherer Quelldateien
 
 ### Lösungsansätze
 
+- While Schleife zum Einlesen der Pakete
+- Aufteilung der Programmlogik in packing.h und packing.c
+- Berechnung der Paketkanten anhand ihrer Koordinaten und Abmessungen
+- Anpassung der tasks.json und Erstellung einer launch.json
+
 ### Ergebnisse
+
+- Einlesen der Container- und Paketdaten aus einer CSV-Datei war erfolgreich
+- Funktion checkBounds (für die Kontrolle, dass es innerhalb eines Containers ist) erstellt und getestet
+- Funktion checkOverlap erstellt und ersten Test gemacht
+- Kompilierung und Ausführung des Programms eingerichtet

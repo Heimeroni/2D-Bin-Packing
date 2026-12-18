@@ -2,17 +2,20 @@
     "tasks": [
         {
             "type": "cppbuild",
-            "label": "C/C++: gcc Aktive Datei kompilieren",
+            "label": "C/C++: gcc Projekt kompilieren",
             "command": "/usr/bin/gcc",
             "args": [
                 "-fdiagnostics-color=always",
+                "-Wall",
+                "-Wextra",
                 "-g",
-                "${file}",
+                "${workspaceFolder}/src/main.c",
+                "${workspaceFolder}/src/packing.c",
                 "-o",
-                "${fileDirname}/${fileBasenameNoExtension}"
+                "${workspaceFolder}/packing"
             ],
             "options": {
-                "cwd": "${fileDirname}"
+                "cwd": "${workspaceFolder}"
             },
             "problemMatcher": [
                 "$gcc"
@@ -20,8 +23,7 @@
             "group": {
                 "kind": "build",
                 "isDefault": true
-            },
-            "detail": "Vom Debugger generierte Aufgabe."
+            }
         }
     ],
     "version": "2.0.0"
